@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1796238381 source:c:\users\user\downloads\automated-quantum-computing-cryostat-qubit-array-grid\main.cpp
+	<iostream>
+	<string>
+	<iomanip>
+	<exception>
+
